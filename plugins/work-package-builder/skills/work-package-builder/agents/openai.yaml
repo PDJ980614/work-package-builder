@@ -1,0 +1,4 @@
+interface:
+  display_name: "Work Package Builder"
+  short_description: "Create multi-file AI execution work packages"
+  default_prompt: "Use $work-package-builder to turn this task into a portable multi-file execution package."

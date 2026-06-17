@@ -1,0 +1,11 @@
+{
+  "name": "work-package-builder",
+  "owner": { "name": "PDJ980614" },
+  "plugins": [
+    {
+      "name": "work-package-builder",
+      "source": "./plugins/work-package-builder",
+      "description": "작업,조사,구현계획,리뷰결과,핸드오프를 Codex,Claude Code 등 파일인식 에이전트가 실행 가능한 이식형 멀티파일 작업패키지로 변환하는 스킬"
+    }
+  ]
+}
